@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">तस्या ट्रिप्स (Tasya Trips)</string>
+    <string name="tagline">सफर शुरू करें। रास्ता हम संभाल लेंगे।</string>
+    <string name="tab_trips">ट्रिप्स</string>
+    <string name="tab_tools">टूल्स</string>
+    <string name="tab_bookings">बुकिंग्स</string>
+    <string name="search_hint">कूर्ग, गोकर्ण, बाली खोजें…</string>
+    <string name="book_now">UPI से बुक करें</string>
+    <string name="admin_portal">एडमिन और कैप्टन पोर्टल</string>
+</resources>

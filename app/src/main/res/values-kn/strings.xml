@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ತಸ್ಯ ಟ್ರಿಪ್ಸ್ (Tasya Trips)</string>
+    <string name="tagline">ಪ್ರಯಾಣಕ್ಕೆ ಸಿದ್ಧರಾಗಿ. ದಾರಿ ನಮ್ಮದು.</string>
+    <string name="tab_trips">ಪ್ರವಾಸಗಳು</string>
+    <string name="tab_tools">ಸಾಧನಗಳು</string>
+    <string name="tab_bookings">ಬುಕಿಂಗ್‌ಗಳು</string>
+    <string name="search_hint">ಕೊಡಗು, ಗೋಕರ್ಣ, ಬಾಲಿ ಹುಡುಕಿ…</string>
+    <string name="book_now">UPI ಮೂಲಕ ಬುಕ್ ಮಾಡಿ</string>
+    <string name="admin_portal">ಅಡ್ಮಿನ್ ಮತ್ತು ಕ್ಯಾಪ್ಟನ್ ಪೋರ್ಟಲ್</string>
+</resources>

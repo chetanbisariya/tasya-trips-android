@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tasya Trips</string>
+    <string name="tagline">Take the trip. We'll hold the map.</string>
+    <string name="tab_trips">Trips</string>
+    <string name="tab_tools">Tools</string>
+    <string name="tab_bookings">Bookings</string>
+    <string name="search_hint">Search Coorg, Gokarna, Bali…</string>
+    <string name="book_now">Book via UPI</string>
+    <string name="admin_portal">Admin &amp; Captain Portal</string>
+</resources>
